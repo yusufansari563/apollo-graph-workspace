@@ -1,0 +1,22 @@
+{
+  "name": "mongo",
+  "version": "1.0.0",
+  "main": "index.js",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "compile": "tsc",
+    "start": "npm run compile && node ./dist/index.js",
+    "dev": "nodemon --exec tsx ./src/index.ts"
+  },
+  "dependencies": {
+    "mongoose": "^9.7.1"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.3",
+    "inversify": "^8.1.1",
+    "reflect-metadata": "^0.2.2",
+    "tsx": "^4.22.4",
+    "typescript": "^6.0.3"
+  }
+}
